@@ -1,0 +1,864 @@
+@keyframes floating {
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+@keyframes floatingSlow{
+
+    0%{
+        transform:translateY(0px) rotate(0deg);
+    }
+
+    50%{
+        transform:translateY(-35px) rotate(3deg);
+    }
+
+    100%{
+        transform:translateY(0px) rotate(0deg);
+    }
+
+}
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+        opacity:.8;
+    }
+
+    50%{
+        transform:scale(1.08);
+        opacity:1;
+    }
+
+    100%{
+        transform:scale(1);
+        opacity:.8;
+    }
+
+}
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:
+        0 0 15px rgba(255,77,166,.3),
+        0 0 30px rgba(255,77,166,.2);
+
+    }
+
+    50%{
+
+        box-shadow:
+        0 0 30px rgba(255,77,166,.7),
+        0 0 60px rgba(255,77,166,.45);
+
+    }
+
+    100%{
+
+        box-shadow:
+        0 0 15px rgba(255,77,166,.3),
+        0 0 30px rgba(255,77,166,.2);
+
+    }
+
+}
+
+@keyframes glowBlue{
+
+    0%{
+
+        box-shadow:
+        0 0 20px rgba(56,189,248,.25),
+        0 0 40px rgba(56,189,248,.15);
+
+    }
+
+    50%{
+
+        box-shadow:
+        0 0 45px rgba(56,189,248,.6),
+        0 0 80px rgba(56,189,248,.4);
+
+    }
+
+    100%{
+
+        box-shadow:
+        0 0 20px rgba(56,189,248,.25),
+        0 0 40px rgba(56,189,248,.15);
+
+    }
+
+}
+
+@keyframes rotate360{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes rotateReverse{
+
+    from{
+
+        transform:rotate(360deg);
+
+    }
+
+    to{
+
+        transform:rotate(0deg);
+
+    }
+
+}
+
+@keyframes shimmer{
+
+    0%{
+
+        background-position:-300px;
+
+    }
+
+    100%{
+
+        background-position:500px;
+
+    }
+
+}
+
+@keyframes neonText{
+
+    0%{
+
+        text-shadow:
+        0 0 8px #ff4da6,
+        0 0 18px #ff4da6;
+
+    }
+
+    50%{
+
+        text-shadow:
+        0 0 18px #ff4da6,
+        0 0 35px #ff4da6,
+        0 0 60px #ff4da6;
+
+    }
+
+    100%{
+
+        text-shadow:
+        0 0 8px #ff4da6,
+        0 0 18px #ff4da6;
+
+    }
+
+}
+
+@keyframes backgroundMove{
+
+    0%{
+
+        background-position:0 0;
+
+    }
+
+    100%{
+
+        background-position:1000px 1000px;
+
+    }
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+        transform:translateY(70px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeLeft{
+
+    from{
+
+        opacity:0;
+        transform:translateX(-80px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes fadeRight{
+
+    from{
+
+        opacity:0;
+        transform:translateX(80px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes zoomIn{
+
+    from{
+
+        opacity:0;
+        transform:scale(.7);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes borderRotate{
+
+    100%{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes gradientFlow{
+
+    0%{
+
+        background-position:0%;
+
+    }
+
+    100%{
+
+        background-position:300%;
+
+    }
+
+}
+.particles{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+overflow:hidden;
+
+pointer-events:none;
+
+z-index:1;
+
+}
+
+.particle{
+
+position:absolute;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.9);
+
+animation:particleFloat linear infinite;
+
+opacity:.5;
+
+}
+
+.particle:nth-child(1){
+
+width:5px;
+
+height:5px;
+
+left:8%;
+
+animation-duration:12s;
+
+animation-delay:0s;
+
+}
+
+.particle:nth-child(2){
+
+width:8px;
+
+height:8px;
+
+left:18%;
+
+animation-duration:18s;
+
+animation-delay:3s;
+
+background:#38bdf8;
+
+}
+
+.particle:nth-child(3){
+
+width:6px;
+
+height:6px;
+
+left:32%;
+
+animation-duration:15s;
+
+animation-delay:6s;
+
+background:#ff4da6;
+
+}
+
+.particle:nth-child(4){
+
+width:10px;
+
+height:10px;
+
+left:46%;
+
+animation-duration:20s;
+
+animation-delay:2s;
+
+background:#8b5cf6;
+
+}
+
+.particle:nth-child(5){
+
+width:7px;
+
+height:7px;
+
+left:60%;
+
+animation-duration:16s;
+
+animation-delay:4s;
+
+}
+
+.particle:nth-child(6){
+
+width:9px;
+
+height:9px;
+
+left:72%;
+
+animation-duration:22s;
+
+animation-delay:7s;
+
+background:#38bdf8;
+
+}
+
+.particle:nth-child(7){
+
+width:6px;
+
+height:6px;
+
+left:84%;
+
+animation-duration:14s;
+
+animation-delay:5s;
+
+background:#ff4da6;
+
+}
+
+.particle:nth-child(8){
+
+width:12px;
+
+height:12px;
+
+left:94%;
+
+animation-duration:24s;
+
+animation-delay:8s;
+
+background:#8b5cf6;
+
+}
+
+@keyframes particleFloat{
+
+0%{
+
+transform:
+
+translateY(110vh)
+
+translateX(0)
+
+scale(0);
+
+opacity:0;
+
+}
+
+10%{
+
+opacity:.9;
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:
+
+translateY(50vh)
+
+translateX(-30px)
+
+scale(1.2);
+
+}
+
+100%{
+
+transform:
+
+translateY(-120px)
+
+translateX(40px)
+
+scale(.3);
+
+opacity:0;
+
+}
+
+}
+
+.glass-card{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.glass-card::before{
+
+content:"";
+
+position:absolute;
+
+top:-150%;
+
+left:-80%;
+
+width:250%;
+
+height:250%;
+
+background:
+
+linear-gradient(
+
+120deg,
+
+transparent,
+
+rgba(255,255,255,.18),
+
+transparent
+
+);
+
+transform:rotate(25deg);
+
+transition:1.2s;
+
+}
+
+.glass-card:hover::before{
+
+top:150%;
+
+left:150%;
+
+}
+
+.glass-card::after{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+border-radius:inherit;
+
+background:
+
+linear-gradient(
+
+135deg,
+
+rgba(255,255,255,.08),
+
+transparent,
+
+rgba(255,255,255,.04)
+
+);
+
+pointer-events:none;
+
+}
+
+.neon-border{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.neon-border::before{
+
+content:"";
+
+position:absolute;
+
+inset:-2px;
+
+border-radius:inherit;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+#ff4da6,
+
+#38bdf8,
+
+#8b5cf6,
+
+#ff4da6
+
+);
+
+background-size:400%;
+
+animation:gradientFlow 8s linear infinite;
+
+z-index:-2;
+
+}
+
+.neon-border::after{
+
+content:"";
+
+position:absolute;
+
+inset:2px;
+
+background:#050816;
+
+border-radius:inherit;
+
+z-index:-1;
+
+}
+
+.hover-lift{
+
+transition:.45s;
+
+}
+
+.hover-lift:hover{
+
+transform:
+
+translateY(-15px)
+
+scale(1.03);
+
+}
+
+.hover-rotate{
+
+transition:.5s;
+
+transform-style:preserve-3d;
+
+}
+
+.hover-rotate:hover{
+
+transform:
+
+rotateX(10deg)
+
+rotateY(-10deg);
+
+}
+
+.blur-light{
+
+position:absolute;
+
+border-radius:50%;
+
+filter:blur(90px);
+
+opacity:.3;
+
+pointer-events:none;
+
+animation:floatingSlow 12s ease-in-out infinite;
+
+}
+
+.blur-pink{
+
+width:320px;
+
+height:320px;
+
+background:#ff4da6;
+
+}
+
+.blur-blue{
+
+width:380px;
+
+height:380px;
+
+background:#38bdf8;
+
+}
+
+.blur-purple{
+
+width:300px;
+
+height:300px;
+
+background:#8b5cf6;
+
+}
+
+.glow-hover{
+
+transition:.45s;
+
+}
+
+.glow-hover:hover{
+
+box-shadow:
+
+0 0 25px rgba(255,77,166,.35),
+
+0 0 60px rgba(255,77,166,.25),
+
+0 0 90px rgba(56,189,248,.20);
+
+}
+
+.image-hover{
+
+overflow:hidden;
+
+border-radius:inherit;
+
+}
+
+.image-hover img{
+
+transition:1s;
+
+}
+
+.image-hover:hover img{
+
+transform:
+
+scale(1.15)
+
+rotate(2deg);
+
+}
+
+.text-gradient{
+
+background:
+
+linear-gradient(
+
+90deg,
+
+#ff4da6,
+
+#38bdf8,
+
+#8b5cf6,
+
+#ff4da6
+
+);
+
+background-size:300%;
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+animation:gradientFlow 6s linear infinite;
+
+}
+
+.floating{
+
+animation:floating 6s ease-in-out infinite;
+
+}
+
+.floating-slow{
+
+animation:floatingSlow 10s ease-in-out infinite;
+
+}
+
+.glow{
+
+animation:glow 3s infinite;
+
+}
+
+.glow-blue{
+
+animation:glowBlue 4s infinite;
+
+}
+
+.rotate{
+
+animation:rotate360 20s linear infinite;
+
+}
+
+.rotate-reverse{
+
+animation:rotateReverse 25s linear infinite;
+
+}
+
+.fade-up{
+
+animation:fadeUp 1s forwards;
+
+}
+
+.fade-left{
+
+animation:fadeLeft 1s forwards;
+
+}
+
+.fade-right{
+
+animation:fadeRight 1s forwards;
+
+}
+
+.zoom{
+
+animation:zoomIn .8s forwards;
+
+}
