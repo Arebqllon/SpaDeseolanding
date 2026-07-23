@@ -735,7 +735,7 @@ GALERIA
 
 .gallery{
 
-padding:120px 0;
+padding:110px 0;
 
 overflow:hidden;
 
@@ -773,9 +773,9 @@ animation-play-state:paused;
 
 .gallery-track img{
 
-width:310px;
+width:260px;
 
-height:420px;
+height:380px;
 
 border-radius:28px;
 
@@ -793,10 +793,13 @@ box-shadow:0 20px 40px rgba(0,0,0,.12);
 
 transform:
 
-scale(1.08)
+scale(1.02)
 
-translateY(-12px);
 
+
+}
+.parrafo{
+    padding-left:50px;
 }
 
 @keyframes galleryMove{
